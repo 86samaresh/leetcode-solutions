@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/86samaresh/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/86samaresh/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/86samaresh/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Enumeration
@@ -55,4 +56,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/86samaresh/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/86samaresh/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/86samaresh/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/86samaresh/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
